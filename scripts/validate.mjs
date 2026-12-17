@@ -8,7 +8,7 @@
  *
  * scripts/tools.txt is exported from the Saddle plugin (see README, "Keeping
  * the skills true"). Tool families that belong to other plugins — saddle-rank-*
- * (Saddle Rank), saddle-knovia-* — and placeholder forms like
+ * (Rank by Saddle), saddle-knovia-* — and placeholder forms like
  * saddle-<plugin>-get-post-seo are skipped.
  */
 import { readFileSync, readdirSync, existsSync } from 'node:fs';

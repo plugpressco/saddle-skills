@@ -26,7 +26,7 @@ post.
    the communities that matter.
 3. `saddle-list-categories`, `saddle-list-tags` and `saddle-list-posts`: what
    the site really writes about.
-4. Top pages. When the site runs SaddleWP Analytics,
+4. Top pages. When the site runs Analytics by Saddle,
    `saddle-analytics-get-breakdown` with `dimension` `page` lists the most
    visited ones, and with `dimension` `referrer` shows which communities
    already send visitors. Without it, use the main menu (`saddle-list-menus`,
@@ -88,7 +88,7 @@ Each draft:
   up: "I run example.com, so I'm biased, but...". No hidden promotion, no
   posing as a customer.
 - **Links only when it helps:** one link to the exact page that goes deeper,
-  not the home page, no tracking codes (SaddleWP Analytics already counts visits
+  not the home page, no tracking codes (Analytics by Saddle already counts visits
   from the thread as a referrer).
 - **Fits the thread:** under about 150 words, in the thread's tone and the
   owner's voice (`saddle-recall` with "voice"). No sales words.
