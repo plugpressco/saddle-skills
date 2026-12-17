@@ -36,8 +36,8 @@ off in search results, a published post with no excerpt, link text like
 "click here", links and buttons a screen reader can't name, missing alt text
 and skipped heading levels. Fix the ones the owner agrees with.
 
-## 4. When the site runs SaddleWP Rank
+## 4. When the site runs Rank by Saddle
 
-SaddleWP Rank adds `saddle-rank-*` tools for AI visibility (how AI assistants
+Rank by Saddle adds `saddle-rank-*` tools for AI visibility (how AI assistants
 see and cite the site). Use them when present; the check tools above still
 cover the classic SEO fields.
